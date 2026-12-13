@@ -1,0 +1,129 @@
+﻿/* stiluri generale: fundal mov inchis, in degrade spre negru */
+body {
+    margin: 0;
+    color: white;
+    font-family: Tahoma, sans-serif;
+    font-size: 11pt;
+    background: radial-gradient(circle at 20% 10%, #4a2a7a, #1a1033, #07040f);/*creeaza un fundal în degrade circular, cu nuante de mov si negru*/
+    min-height: 100vh; /* inaltimea minima a paginii este egală cu inaltimea ferestrei browserului.*/
+    /* vh = viewport height (inaltimea ferestrei browserului) 
+       100vh = 100% din inaltimea ferestrei */
+}
+
+/* bara de sus */
+#antet 
+{
+    overflow: hidden; /* bara isi cuprinde elementele cu float din interior */
+    padding: 14px 24px;
+    border-bottom: 2px solid #b794f6;
+}
+
+/* titlul, in stanga, cu umbra luminoasa (efect neon) */
+h1 {
+    float: left;
+    margin: 0;
+    color: #ff8fab;
+    letter-spacing: 6px;
+    text-shadow: 0 0 6px #ff5f8f, 0 0 16px #b794f6;
+}
+
+/* campul pentru nume si butonul START, in dreapta */
+#jucator 
+{
+    float: right;
+}
+
+/* zona de joc este asezata in stanga */
+#joc 
+{
+    float: left;
+    margin: 24px;
+}
+
+/* canvas-ul in care se deseneaza jocul */
+canvas 
+{
+    border: 2px solid #b794f6;
+    border-radius: 6px;
+}
+
+/* panoul cu informatii este asezat in dreapta zonei de joc */
+#lateral 
+{
+    float: left;
+    width: 300px;
+    margin-top: 24px;
+}
+
+/* casetele din panou */
+.panou {
+    margin-bottom: 16px; /*distanta intre casetele laterale, una sub alta*/
+    padding: 14px 16px;
+    background-color: rgba(255, 255, 255, 0.06);
+    border: 2px solid #b794f6;
+    border-radius: 10px;
+}
+
+    .panou h2 
+    {
+        font-size: 10pt;
+        color: #b9b3e8;
+    }
+
+    .panou p 
+    {
+        margin: 6px 0;
+    }
+
+/* valorile pentru scor si vieti */
+#scor, #vieti 
+{
+    font-size: 16pt;
+    font-weight: bold;
+}
+
+/* campul pentru nume si butonul START */
+input 
+{
+    width: 200px;
+    padding: 8px;
+    border: 2px solid #b794f6;
+    border-radius: 8px;
+    background-color: rgba(255, 255, 255, 0.08);
+    color: white;
+}
+
+#btnStart 
+{
+    width: 100px;
+    background-color: #ff5f8f;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* tabelul cu cele mai bune scoruri */
+table 
+{
+    width: 100%; /* tabelul ocupa toata latimea elementului parinte */
+    border-collapse: collapse; /* uneste bordurile celulelor vecine, astfel incat să nu apara linii duble*/
+}
+
+th, td 
+{
+    padding: 4px;
+    text-align: left;
+    border-bottom: 1px solid #b794f6;
+}
+
+/* Stilizează textul celulelor de antet ale tabelului */
+th 
+{
+    color: #b9b3e8;
+}
+
+/* lista de comenzi */
+ul 
+{
+    padding-left: 18px; /* stabileste distanta din stanga pentru indentarea listei si marcatori */
+    line-height: 1.8; /* mareste distanta verticala dintre randurile listei */
+}

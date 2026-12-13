@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="utf-8">
+    <title>Asteroids</title>
+    <!-- fisierul cu stilurile (CSS) -->
+    <link rel="stylesheet" href="5_1086_PUSCASU_Daria-Mihaela.css">
+    <!-- fisierul cu codul JavaScript -->
+    <script src="5_1086_PUSCASU_Daria-Mihaela.js"></script>
+</head>
+<body>
+    <!-- bara de sus: titlul (stanga) si datele jucatorului (dreapta) -->
+    <div id="antet">
+        <h1>ASTEROIDS</h1>
+        <div id="jucator">
+            <input id="numeJucator" placeholder="Numele tău">
+            <input type="button" id="btnStart" value="START">
+        </div>
+    </div>
+
+    <!-- zona de joc (stanga) -->
+    <div id="joc">
+        <canvas width="800" height="560"></canvas>
+    </div>
+
+    <!-- panoul cu informatii (dreapta) -->
+    <div id="lateral">
+        <div class="panou">
+            <h2>JOC CURENT</h2>
+            <p>Scor: <span id="scor">0</span></p>
+            <p>Vieți: <span id="vieti">3</span></p>
+        </div>
+
+        <div class="panou">
+            <h2>CEI MAI BUNI 5</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>#</th>
+                        <th>Jucător</th>
+                        <th>Scor</th>
+                    </tr>
+                </thead>
+                <tbody id="topScoruri">
+                </tbody>
+            </table>
+        </div>
+        <!--randurile cu jucatorii ai scorurile vor fi introduse dinamic de JavaScript de aceea tbody are doar id-->
+
+        <div class="panou">
+            <h2>COMENZI</h2>
+            <ul>
+                <li>Săgeți – deplasare navă</li>
+                <li>Z – rotire stânga</li>
+                <li>C – rotire dreapta</li>
+                <li>X – lansare rachetă</li>
+            </ul>
+        </div>
+    </div>
+</body>
+</html>
